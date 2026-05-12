@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Computer Rack Visualization</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <h1>Computer Rack Visualization</h1>
+    <div class="rack-container">
+        <div class="rack-views">
+            <div class="rack-section">
+                <h2>Front View</h2>
+                <div id="front-rack-view"></div>
+            </div>
+            <div class="rack-section">
+                <h2>Back View</h2>
+                <div id="back-rack-view"></div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Detail Modal -->
+    <div id="box-detail" class="modal-content modal hidden">
+        <div class="modal-header">
+            <h3 id="box-title">Box Details</h3>
+            <button id="close-detail" class="close-button">&times;</button>
+        </div>
+        <div class="detail-views-container">
+            <div class="detail-section">
+                <h4>Front View</h4>
+                <div id="detail-front-view" class="detail-view">
+                    <!-- Front view detail box will be rendered here -->
+                </div>
+            </div>
+            <div class="detail-section">
+                <h4>Back View</h4>
+                <div id="detail-back-view" class="detail-view">
+                    <!-- Back view detail box will be rendered here -->
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
